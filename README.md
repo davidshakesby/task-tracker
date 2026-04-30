@@ -17,7 +17,7 @@ src/
 ┣ components/
 ┃ ┗ Tracker.tsx
 ┣ tests/
-┃ ┗ TaskTracker.test.tsx
+┃ ┗ Tracker.test.tsx
 ┣ App.tsx
 ┣ main.tsx
 ┣ setupTests.ts
